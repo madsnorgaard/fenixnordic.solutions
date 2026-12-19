@@ -29,6 +29,8 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "php"
+        versions: [">= 8.6"]
 
   - package-ecosystem: "npm"
     directory: "/frontend"

@@ -76,6 +76,9 @@ jobs:
           test "$code" = "404"
           docker stop fenix-site
 
+      - name: Build the mailer image
+        run: docker build -t fenix-mailer ../mailer
+
   deploy:
     needs: build
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
