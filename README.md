@@ -141,7 +141,6 @@ Rollback: the state before the 2026 redesign is tagged `pre-redesign`. Revert ma
 | `nuxt` | `fenix_nuxt` | Static site via nginx, Traefik-routed to fenixnordic.solutions |
 | `mailer` | `fenix_mailer` | PHP relay for the contact form at `/api/contact` |
 | `fenix_db` | `fenix_db` | MariaDB 11, internal only |
-| `phpmyadmin` | `fenix_db_admin` | DB admin at phpmyadmin.fenixnordic.solutions |
 | `fenix_redis` | `fenix_redis` | Redis, internal only |
 | `fenix_solr` | `fenix_solr` | Solr 8.11, internal only |
 
