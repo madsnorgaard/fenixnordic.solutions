@@ -86,7 +86,7 @@ export default defineNuxtConfig({
         {
           'defer': true,
           'data-domain': 'fenixnordic.solutions',
-          'src': 'https://analytics.theazanianprepper.online/js/script.file-downloads.hash.outbound-links.js',
+          'src': 'https://analytics.madsnorgaard.net/js/script.file-downloads.hash.outbound-links.js',
         },
         {
           innerHTML: 'window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }',
