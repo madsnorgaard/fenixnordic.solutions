@@ -140,13 +140,5 @@ Rollback: the state before the 2026 redesign is tagged `pre-redesign`. Revert ma
 |---------|-----------|---------|
 | `nuxt` | `fenix_nuxt` | Static site via nginx, Traefik-routed to fenixnordic.solutions |
 | `mailer` | `fenix_mailer` | PHP relay for the contact form at `/api/contact` |
-| `fenix_db` | `fenix_db` | MariaDB 11, internal only |
-| `fenix_redis` | `fenix_redis` | Redis, internal only |
-| `fenix_solr` | `fenix_solr` | Solr 8.11, internal only |
 
 Security headers, including the CSP, are set by Traefik in `docker-compose.yml`. Do not add them in nginx or in `nuxt.config.ts`.
-
-## Known issues
-
-- `fenix_solr` must not expose port 8983 on the host; `madsnorgaard_solr` owns it.
-- Old Drupal artefacts (`web/`, `composer.json`, `settings.php`) remain in the repo root and are unused by the site.
